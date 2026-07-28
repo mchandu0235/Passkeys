@@ -1,0 +1,33 @@
+name: PasskeyAuth
+options:
+  bundleIdPrefix: com.passkeyauth
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    INFOPLIST_FILE: PasskeyAuth/Info.plist
+    GENERATE_INFOPLIST_FILE: YES
+    PRODUCT_BUNDLE_IDENTIFIER: com.passkeyauth.app
+targets:
+  PasskeyAuth:
+    type: application
+    platform: iOS
+    sources:
+      - PasskeyAuth
+    settings:
+      base:
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSCameraUsageDescription: Scan the QR code shown on the web login page.
+        INFOPLIST_KEY_CFBundleDisplayName: Passkey Auth
+    info:
+      path: PasskeyAuth/Info.plist
+      properties:
+        CFBundleURLTypes:
+          - CFBundleURLName: com.passkeyauth.app
+            CFBundleURLSchemes:
+              - passkeyauth
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+          NSAllowsArbitraryLoads: true

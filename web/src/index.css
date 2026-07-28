@@ -1,0 +1,64 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Sora:wght@400;500;600&display=swap");
+
+:root {
+  --ink: #0f1c17;
+  --foam: #e8f2ec;
+  --moss: #1f6b4a;
+  --moss-deep: #134833;
+  --leaf: #3d9b6e;
+  --sand: #d4e5db;
+  --mist: rgba(15, 28, 23, 0.08);
+  --danger: #b42318;
+  --radius: 14px;
+  --shadow: 0 24px 60px rgba(15, 28, 23, 0.12);
+  font-family: "Sora", sans-serif;
+  color: var(--ink);
+  background: var(--foam);
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 80% 50% at 10% -10%, #b8e0c8 0%, transparent 55%),
+    radial-gradient(ellipse 60% 40% at 100% 0%, #9fd0b5 0%, transparent 45%),
+    linear-gradient(165deg, #f3faf6 0%, #dceee4 45%, #c5dfd0 100%);
+}
+
+h1,
+h2,
+h3,
+.brand {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+a {
+  color: var(--moss);
+}
